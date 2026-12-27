@@ -233,7 +233,7 @@ img{max-width:100%}
 @media (max-width:640px){
   :root{--pad:20px}
   .nav .wrap{gap:12px}
-  .nav-menu{gap:14px;font-size:11px;letter-spacing:.06em}
+  .nav-menu{gap:10px;font-size:10.5px;letter-spacing:.02em;flex-wrap:nowrap}
   .brand span{font-size:13px}
 
   .hero{grid-template-rows:1fr auto}

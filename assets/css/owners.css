@@ -74,3 +74,4 @@
   .o-brief{padding:22px 20px 16px}
   .o .nav-menu{gap:16px}
 }
+.o-hero h1.o-long{font-size:clamp(38px,4.6vw,58px);text-wrap:wrap}

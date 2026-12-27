@@ -1,6 +1,8 @@
-/* /owners: el asistente revisa las cinco empresas y sólo frena en las que necesitan un OK. */
+/* Home: el asistente revisa las cinco empresas y sólo frena en las que necesitan un OK. */
 (function(){
   'use strict';
+  /* links viejos a un caso (/#lati) siguen en /work */
+  if(/^#(brain|hacetupedido|sagrado|lati|worker|quinton|presencia|aires|partymarket|casas|gymcounter|museo|alko|lab)$/.test(location.hash))return location.replace('/work'+location.hash);
   var box=document.getElementById('watch');if(!box)return;
   var cos=[].slice.call(box.querySelectorAll('[data-co]'));
   var note=box.querySelector('[data-end]'),again=box.querySelector('[data-again]'),first=note.textContent;
@@ -13,7 +15,7 @@
   }
   function done(i){
     if(cos[i].classList.contains('done')||cos[i].classList.contains('wait'))return;
-    st(i,'done','Done.');
+    st(i,'done','Done.');if(window.oPulse)oPulse();
     if(!--left){note.textContent="That's all. The rest of Tuesday is yours.";again.hidden=false}
   }
   function tapAll(){

@@ -6,11 +6,11 @@ Sitio estático (HTML + CSS + JS vanilla, sin build step) desplegado en Vercel s
 ## Estructura
 
 ```
-index.html              Home en inglés   (/)   ← idioma principal
-es/index.html           Home en español  (/es)
-owners.html             Landing para dueños con varias empresas (/owners), solo en inglés
+es/index.html           Home en español  (/es), portfolio
+index.html              Home: landing para dueños con varias empresas, solo en inglés (antes /owners, que redirige)
+work.html               Portfolio completo en inglés (/work); su versión en español es /es
 assets/css/style.css    Sistema de diseño y layout
-assets/css/owners.css   Solo owners.html (clases o-*), se carga después de style.css
+assets/css/owners.css   Solo index.html (clases o-*), se carga después de style.css
 assets/js/app.js        Interacciones: logo, reveals, mockups al scroll, marquees, HUD
 assets/js/beast-logo.js Logo animado del hero (gruñido + cyberpunk)
 assets/img/             Capas del logo, capturas de casos, favicons, OG images

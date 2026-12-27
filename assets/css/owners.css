@@ -1,9 +1,9 @@
-/* Home en inglés: oferta para dueños con varias empresas. Se carga después de style.css. Todo con prefijo o-. */
+/* Landing /owners: oferta para dueños con varias empresas. Se carga después de style.css. Todo con prefijo o-. */
 :root{--paper:#F3F7F9;--ink:#0A1A28;--ink-2:#4B6071;--rule:#D3DEE5;--warn:#B4460F}
 .o{--wrap:1180px}
 .o h1,.o h2,.o h3,.o p{margin:0}
 .nav-menu .o-navcta{color:var(--accent)}
-.o-sec{max-width:var(--wrap);margin:0 auto;padding:clamp(72px,9vw,128px) var(--pad)}
+.o-sec{max-width:var(--wrap);margin:0 auto;padding:clamp(52px,6vw,84px) var(--pad)}
 .o-sec h2{font-size:clamp(32px,4.4vw,56px);font-weight:600;letter-spacing:-.035em;line-height:1.05;max-width:18ch;text-wrap:balance}
 .o-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--accent);color:var(--bg);font-weight:600;font-size:17px;transition:background .2s}
 .o-btn:hover{background:#7ADDF8;color:var(--bg)}
@@ -30,10 +30,21 @@
 .o-brief li.is-warn p{color:var(--warn);font-weight:500}
 .o-note{margin-top:14px!important;font-size:14px;color:var(--muted);text-align:center}
 
-.o-fix{margin-top:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
-.o-fix article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px clamp(28px,6vw,88px);padding:clamp(28px,3.4vw,44px) 0;border-top:1px solid var(--line)}
-.o-fix h3{font-size:clamp(23px,2.5vw,32px);font-weight:500;letter-spacing:-.025em;line-height:1.15;max-width:20ch}
-.o-fix p{font-size:18px;line-height:1.55;color:var(--soft);max-width:48ch}
+.o-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,52px)}
+.o-tiles article{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line)}
+.o-tiles article>div{padding:28px 28px 20px}
+.o-tiles h3{font-size:24px;font-weight:600;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
+.o-tiles p{margin-top:12px;font-size:17px;line-height:1.5;color:var(--soft)}
+.o-tiles svg{display:block;width:100%;height:auto;margin-top:auto}
+.o-tiles .o-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}
+.o-wide>div{padding:clamp(28px,4vw,56px)!important}
+.o-wide h3{font-size:clamp(28px,3.2vw,42px)}
+.o-wide p{font-size:18px}
+.o-wide svg{margin:0;padding:16px 20px 16px 0}
+.o-pulse{transform-box:fill-box;transform-origin:center;animation:o-pulse 2s ease-out infinite}
+.o-win{animation:o-win 6s steps(1) infinite}
+@keyframes o-pulse{to{transform:scale(3);opacity:0}}
+@keyframes o-win{60%{fill:#1C3B50}}
 
 .o-band{background:var(--bg-2)}
 .o-steps{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);counter-reset:s}
@@ -42,29 +53,33 @@
 .o-steps h3{margin-top:18px;font-size:22px;font-weight:600;letter-spacing:-.02em}
 .o-steps p{margin-top:10px;font-size:17px;line-height:1.55;color:var(--soft)}
 
-.o-split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
+.o-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px);align-items:start}
 .o-split .o-lead{margin-top:20px!important}
-.o-list{list-style:none;margin:0;padding:0}
+.o-list{list-style:none;margin:28px 0 0;padding:0}
 .o-list li{padding:20px 0;border-top:1px solid var(--line);font-size:18px;line-height:1.5;color:var(--soft)}
 .o-list li:last-child{border-bottom:1px solid var(--line)}
 .o-list b{color:var(--text);font-weight:600}
-.o-shot{border-radius:14px;overflow:hidden;border:1px solid rgba(56,200,242,.22)}
-.o-shot img{display:block;width:100%;height:auto}
 .o-link{display:inline-block;margin-top:22px;color:var(--accent);text-decoration:underline;text-underline-offset:5px;font-size:17px}
-.o-who{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.o-who img{width:200px;height:214px;object-fit:cover;border-radius:18px;display:block}
+.o-who{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:start}
+.o-who h3{font-size:24px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.o-who img{width:150px;height:190px;object-fit:cover;border-radius:18px;display:block}
 .o-who p{margin-top:16px;font-size:18px;line-height:1.55;color:var(--soft);max-width:58ch}
+.o-qs{margin-top:24px}
 .o-faq details{border-top:1px solid var(--line)}
 .o-faq details:last-child{border-bottom:1px solid var(--line)}
 .o-faq summary{cursor:pointer;padding:20px 0;font-size:19px;font-weight:500}
 .o-faq details p{padding:0 0 24px;font-size:17px;line-height:1.55;color:var(--soft);max-width:60ch}
-.o-end{text-align:center;padding-top:clamp(80px,11vw,150px)}
-.o-end h2{margin:0 auto;max-width:17ch}
-.o-end .o-lead{margin-left:auto!important;margin-right:auto!important}
+.o-end{text-align:center;background:var(--accent);color:var(--bg);border-radius:24px;padding:clamp(44px,5vw,72px) clamp(24px,3vw,44px)}
+.o-end h2{margin:0 auto;font-size:clamp(30px,3.4vw,44px)}
 .o-end .o-cta{justify-content:center;flex-direction:column}
+.o-end .o-btn{background:var(--bg);color:#fff}
+.o-end .o-btn:hover{background:#0F2A3E;color:#fff}
+.o-end small,.o-end .o-link{color:var(--bg)}
+.o-end .o-link{margin:0;font-size:inherit}
+.o-end a:focus-visible{outline-color:var(--bg)}
 
 @media(max-width:860px){
-  .o-hero,.o-split,.o-fix article,.o-steps{grid-template-columns:minmax(0,1fr)}
+  .o-hero,.o-split,.o-steps,.o-tiles,.o-tiles .o-wide{grid-template-columns:minmax(0,1fr)}
   .o-hero{padding-top:104px}
   .o .nav-menu .o-hide,.o-hide{display:none}
 }
@@ -74,4 +89,9 @@
   .o-brief{padding:22px 20px 16px}
   .o .nav-menu{gap:16px}
 }
-.o-hero h1.o-long{font-size:clamp(38px,4.6vw,58px);text-wrap:wrap}
+@media(prefers-reduced-motion:reduce){.o-pulse,.o-win{animation:none}}
+.o-faq summary{display:flex;justify-content:space-between;gap:16px;list-style:none}
+.o-faq summary::-webkit-details-marker{display:none}
+.o-faq summary:after{content:"+";color:var(--accent);font-size:24px;line-height:1}
+.o-faq details[open] summary:after{content:"\2212"}
+@media(max-width:560px){.o-wide svg{padding:0 8px 16px}.o-wide svg text{font-size:27px}}

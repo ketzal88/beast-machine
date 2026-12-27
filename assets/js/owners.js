@@ -1,8 +1,8 @@
-/* /owners: el lobo revisa las cinco empresas y sólo frena en las que necesitan un OK. */
+/* /owners: el asistente revisa las cinco empresas y sólo frena en las que necesitan un OK. */
 (function(){
   'use strict';
   var box=document.getElementById('watch');if(!box)return;
-  var cos=[].slice.call(box.querySelectorAll('[data-co]')),wires=[].slice.call(box.querySelectorAll('[data-wire]'));
+  var cos=[].slice.call(box.querySelectorAll('[data-co]'));
   var note=box.querySelector('[data-end]'),again=box.querySelector('[data-again]'),first=note.textContent;
   var calm=matchMedia('(prefers-reduced-motion:reduce)').matches,auto=!calm,timers=[],left;
   function later(f,ms){timers.push(setTimeout(f,ms))}
@@ -10,12 +10,10 @@
     var c=cos[i],warn=!!c.querySelector('button');
     c.className=(warn?'is-warn ':'')+cls;
     var s=c.querySelector('[data-st]');s.textContent=txt||s.dataset.st;
-    wires[i].setAttribute('class',cls==='wait'?'':warn&&cls!=='done'?'hot':'on');
   }
-  function pulse(i){var w=wires[i];w.classList.remove('go');w.getBoundingClientRect();w.classList.add('go')}
   function done(i){
     if(cos[i].classList.contains('done')||cos[i].classList.contains('wait'))return;
-    st(i,'done','Done.');pulse(i);
+    st(i,'done','Done.');
     if(!--left){note.textContent="That's all. The rest of Tuesday is yours.";again.hidden=false}
   }
   function tapAll(){
@@ -32,7 +30,6 @@
     cos.forEach(function(c,i){
       if(calm)return st(i,'');
       st(i,'wait','Checking');
-      later(function(){pulse(i)},900+i*550);
       later(function(){st(i,'')},1500+i*550);
     });
     if(!calm)later(tapAll,1500+cos.length*550);

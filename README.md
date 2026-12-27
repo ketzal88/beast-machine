@@ -6,11 +6,11 @@ Sitio estático (HTML + CSS + JS vanilla, sin build step) desplegado en Vercel s
 ## Estructura
 
 ```
-index.html              Oferta para dueños con varias empresas, en inglés (/)
-work.html               Portfolio en inglés (/work); las anclas viejas /#caso redirigen acá
-es/index.html           Portfolio en español (/es), espejo de work.html
+index.html              Home en inglés   (/)   ← idioma principal
+es/index.html           Home en español  (/es)
+owners.html             Landing para dueños con varias empresas (/owners), solo en inglés
 assets/css/style.css    Sistema de diseño y layout
-assets/css/owners.css   Solo la home en inglés (clases o-*), se carga después de style.css
+assets/css/owners.css   Solo owners.html (clases o-*), se carga después de style.css
 assets/js/app.js        Interacciones: logo, reveals, mockups al scroll, marquees, HUD
 assets/js/beast-logo.js Logo animado del hero (gruñido + cyberpunk)
 assets/img/             Capas del logo, capturas de casos, favicons, OG images
@@ -20,7 +20,7 @@ assets/img/source/      Archivos originales del branding (JPG con fondo blanco)
 robots.txt · sitemap.xml · site.webmanifest · vercel.json
 ```
 
-Las dos versiones del portfolio (`work.html` y `es/index.html`) son archivos HTML independientes (mejor para SEO que un
+Las dos versiones de idioma son archivos HTML independientes (mejor para SEO que un
 toggle por JavaScript). Comparten el mismo CSS y JS. Si se edita el contenido de una,
 hay que replicar el cambio en la otra y revisar `sitemap.xml`.
 

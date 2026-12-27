@@ -3,24 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Los links viejos a un caso (/#brain) ahora viven en /work */
-if(/^#(work|lab|brain|hacetupedido|sagrado|lati|worker|quinton|presencia|aires|partymarket|casas|gymcounter|museo|alko)$/.test(location.hash))location.replace('/work'+location.hash)</script>
-<title>Beast Machine | Get your time back from your companies</title>
-<meta name="description" content="We build a private daily brief for owners with more than one company: sales, cash, ad spend and anything that looks wrong, on your phone at 8 AM.">
+<title>Beast Machine | Digital Product Development in Buenos Aires</title>
+<meta name="description" content="Beast Machine designs, builds and ships digital products: mobile apps, web platforms, custom software, APIs and automation. Based in Buenos Aires, Argentina.">
 <link rel="canonical" href="https://beastmachine.space/">
+<link rel="alternate" hreflang="en" href="https://beastmachine.space/">
+<link rel="alternate" hreflang="es" href="https://beastmachine.space/es">
+<link rel="alternate" hreflang="x-default" href="https://beastmachine.space/">
 <meta name="theme-color" content="#05101C">
 <meta name="robots" content="index, follow, max-image-preview:large">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_AR">
 <meta property="og:site_name" content="Beast Machine">
 <meta property="og:url" content="https://beastmachine.space/">
-<meta property="og:title" content="Get your time back from your companies">
-<meta property="og:description" content="One private brief at 8 AM with how each business is doing and which ones need you.">
-<meta property="og:image" content="https://beastmachine.space/assets/img/og-owners.jpg">
+<meta property="og:title" content="Beast Machine | Digital products built to scale">
+<meta property="og:description" content="We design, build and ship software for companies and startups. From first prototype to production.">
+<meta property="og:image" content="https://beastmachine.space/assets/img/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Beast Machine | Digital products built to scale">
+<meta name="twitter:description" content="We design, build and ship software for companies and startups.">
+<meta name="twitter:image" content="https://beastmachine.space/assets/img/og-en.jpg">
 
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
@@ -30,18 +35,41 @@ if(/^#(work|lab|brain|hacetupedido|sagrado|lati|worker|quinton|presencia|aires|p
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/assets/img/logo-front-base.png?v=6" type="image/png">
+<link rel="preload" as="image" href="/assets/img/logo-front-mark.png?v=1" type="image/png">
+<link rel="preload" as="image" href="/assets/img/logo-front-eyes.png?v=6" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css?v=26">
-<link rel="stylesheet" href="/assets/css/owners.css?v=1">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://beastmachine.space/#org", "name": "Beast Machine", "url": "https://beastmachine.space/", "logo": "https://beastmachine.space/assets/img/favicon-192.png", "image": "https://beastmachine.space/assets/img/og-owners.jpg", "description": "We build a private daily brief for owners with more than one company: sales, cash, ad spend and anything that looks wrong, on your phone at 8 AM.", "founder": {"@type": "Person", "@id": "https://www.gabiuccello.com/#gabi", "name": "Gabi Uccello", "url": "https://www.gabiuccello.com/en/"}, "contactPoint": {"@type": "ContactPoint", "telephone": "+54-9-11-3255-6383", "contactType": "sales", "availableLanguage": ["English", "Spanish"]}}, {"@type": "Service", "name": "Daily brief for owners of several companies", "serviceType": "Business reporting and automation", "provider": {"@id": "https://beastmachine.space/#org"}, "areaServed": "US", "description": "We build a private daily brief for owners with more than one company: sales, cash, ad spend and anything that looks wrong, on your phone at 8 AM."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The diagnosis has a fixed price, and you get it in writing before we start. The build and the monthly fee depend on how many companies you have and what they run on, so we quote them once the diagnosis is done."}}, {"@type": "Question", "name": "Do my companies have to change the software they use?", "acceptedAnswer": {"@type": "Answer", "text": "No. We read from what they already have. If one of your tools can't be connected, we tell you during the diagnosis, before you pay for a build."}}, {"@type": "Question", "name": "Is this AI?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, AI does the reading and writes the brief. The figures come straight from your systems, and it doesn't send, pay or change anything unless you approve it."}}, {"@type": "Question", "name": "I only have one company. Does it make sense?", "acceptedAnswer": {"@type": "Answer", "text": "It can, if that company has several locations or your numbers live in different places. Tell us on the call and we'll say so if it doesn't."}}, {"@type": "Question", "name": "Can you help with my homes and family paperwork too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Gabi handles that privately, outside your companies. You can read about it at gabiuccello.com/en."}}]}]}
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Beast Machine",
+  "url": "https://beastmachine.space/",
+  "logo": "https://beastmachine.space/assets/img/favicon-192.png",
+  "image": "https://beastmachine.space/assets/img/og-en.jpg",
+  "description": "Digital product development: mobile apps, web platforms, custom software, APIs, integrations and automation.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Buenos Aires",
+    "addressCountry": "AR"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+54-9-11-3255-6383",
+    "contactType": "sales",
+    "availableLanguage": ["Spanish", "English"]
+  }
+}
 </script>
 </head>
-<body class="o">
+<body>
 
-<a class="skip-link" href="#fixes">Skip to content</a>
+<a class="skip-link" href="#work">Skip to content</a>
 
+<!-- ── NAV ─────────────────────────────────────────────────────────────── -->
 <header class="nav">
   <div class="wrap">
     <a href="#top" class="brand" aria-label="Beast Machine, home">
@@ -49,136 +77,461 @@ if(/^#(work|lab|brain|hacetupedido|sagrado|lati|worker|quinton|presencia|aires|p
       <span>Beast Machine</span>
     </a>
     <nav class="nav-menu" aria-label="Main navigation">
-      <a class="o-hide" href="#how">How it works</a>
-      <a class="o-hide" href="#privacy">Privacy</a>
-      <a class="o-hide" href="/work">Work</a>
-      <a class="o-navcta" href="https://calendar.app.google/Eo3YfiNsUt7Au1s8A" target="_blank" rel="noopener">Book a call</a>
+      <a href="/owners">For owners</a>
+      <a href="#work">Work</a>
+      <a href="#lab">Lab</a>
+      <a href="#contact">Contact</a>
+      <a href="/es" hreflang="es">ES</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-  <section class="o-hero" id="top">
-    <div>
-      <p class="o-for">For owners with more than one company</p>
-      <h1>Get your time back from your companies.</h1>
-      <p class="o-lead">Every morning at&nbsp;8 you get one private brief with how each business is doing and which ones need you. You deal with those, and the rest of the day is yours to spend how you want.</p>
-      <div class="o-cta">
-        <a class="o-btn" href="https://calendar.app.google/Eo3YfiNsUt7Au1s8A" target="_blank" rel="noopener">Book a private call</a>
-        <small>Free, and we can sign an NDA first.</small>
+  <!-- ── HERO ──────────────────────────────────────────────────────────── -->
+  <section class="hero" id="top" data-hero>
+    <div class="hero-glow" data-glow aria-hidden="true"></div>
+
+    <div class="hero-words" aria-hidden="true">
+      <div class="hero-word" data-hero-word>BEAST</div>
+      <div class="hero-word" data-hero-word>MACHINE</div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="wolf" data-wolf>
+        <div class="beast" data-beast>
+          <div class="beast-halo"></div>
+          <div class="beast-halo2"></div>
+          <div class="beast-head">
+            <img class="beast-base" src="/assets/img/logo-front-base.png?v=6" alt="Beast Machine" width="559" height="625">
+            <img class="beast-mark" src="/assets/img/logo-front-mark.png?v=1" alt="" width="559" height="625">
+            <div class="beast-mouth"><div class="beast-teeth-top"><i style="width:12%;height:100%;background:#eef6f9;clip-path:polygon(0 0,100% 0,55% 100%)"></i><i style="width:8%;height:42%;background:#dfeaee;clip-path:polygon(0 0,100% 0,50% 100%)"></i><i style="width:8%;height:36%;background:#dfeaee;clip-path:polygon(0 0,100% 0,50% 100%)"></i><i style="width:8%;height:36%;background:#dfeaee;clip-path:polygon(0 0,100% 0,50% 100%)"></i><i style="width:8%;height:42%;background:#dfeaee;clip-path:polygon(0 0,100% 0,50% 100%)"></i><i style="width:12%;height:100%;background:#eef6f9;clip-path:polygon(0 0,100% 0,45% 100%)"></i></div><div class="beast-teeth-bot"><i style="width:12%;height:100%;background:#e6f0f3;clip-path:polygon(50% 0,100% 100%,0 100%)"></i><i style="width:9%;height:45%;background:#d3e0e5;clip-path:polygon(50% 0,100% 100%,0 100%)"></i><i style="width:9%;height:40%;background:#d3e0e5;clip-path:polygon(50% 0,100% 100%,0 100%)"></i><i style="width:9%;height:45%;background:#d3e0e5;clip-path:polygon(50% 0,100% 100%,0 100%)"></i><i style="width:12%;height:100%;background:#e6f0f3;clip-path:polygon(50% 0,100% 100%,0 100%)"></i></div></div>
+            <img class="beast-jaw" src="/assets/img/logo-front-mark.png?v=1" alt="" width="559" height="625">
+            <img class="beast-snout" src="/assets/img/logo-front-mark.png?v=1" alt="" width="559" height="625">
+            <div class="beast-svg"></div>
+            <img class="beast-eyes" src="/assets/img/logo-front-eyes.png?v=6" alt="" width="559" height="625">
+            <div class="beast-lid beast-lid-l"></div>
+            <div class="beast-lid beast-lid-r"></div>
+            <div class="beast-rgb beast-rgb-c"></div>
+            <div class="beast-rgb beast-rgb-m"></div>
+            <img class="beast-slice" src="/assets/img/logo-front-mark.png?v=1" alt="" width="559" height="625">
+            <img class="beast-slice" src="/assets/img/logo-front-mark.png?v=1" alt="" width="559" height="625">
+            <img class="beast-slice" src="/assets/img/logo-front-mark.png?v=1" alt="" width="559" height="625">
+            <div class="beast-scan"></div>
+          </div>
+          <div class="beast-ring" style="--ring:#ff2bd6"></div>
+          <div class="beast-ring" style="--ring:#4cc6f2"></div>
+          <div class="beast-ring" style="--ring:#ff2bd6"></div>
+        </div>
       </div>
     </div>
-    <div>
-      <div class="o-brief" role="img" aria-label="Sample morning brief: five companies, two of them need a decision from the owner">
-        <header><b>8:00</b><span>Tuesday, on your phone</span></header>
-        <p class="o-sum">Three companies are on track. Two need you today.</p>
-        <ul>
-          <li class="is-warn"><b>Restaurants</b><i>$41,300</i><p>A supplier charged the same invoice twice.</p></li>
-          <li class="is-warn"><b>Online store</b><i>$18,900</i><p>Ads cost more than usual and sales didn't follow.</p></li>
-          <li><b>Car wash</b><i>$9,750</i><p>Normal day.</p></li>
-          <li><b>Rentals</b><i>$12,400</i><p>All rents in for the month.</p></li>
-          <li><b>Clinic</b><i>$22,100</i><p>Fully booked through Friday.</p></li>
-        </ul>
-      </div>
-      <p class="o-note">Sample brief. The companies and figures are made up.</p>
+
+    <div class="hero-meta">
+      <span>Digital products<br>Buenos Aires</span>
+      <span>Scroll ↓</span>
+      <span>19 works<br>2023 — 2026</span>
     </div>
   </section>
 
-  <section class="o-sec" id="fixes">
-    <h2 data-reveal>Where your time goes today</h2>
-    <div class="o-fix">
-      <article data-reveal>
-        <h3>You find out about problems weeks later.</h3>
-        <p>We connect the systems your companies already use and send you one short brief every day. If something looks wrong, it's at the top.</p>
-      </article>
-      <article data-reveal>
-        <h3>Every decision waits for you.</h3>
-        <p>We set up an assistant that learns how you decide. It sorts your email and WhatsApp, prepares your meetings and follows up on what people promised you. You approve anything that goes out.</p>
-      </article>
-      <article data-reveal>
-        <h3>Money leaves and nobody notices.</h3>
-        <p>We go through expenses, contracts, subscriptions and vendors in every company, and give you a list of what to cancel, renegotiate or ask about.</p>
-      </article>
-    </div>
+  <!-- ── STATEMENT ─────────────────────────────────────────────────────── -->
+  <section class="statement">
+    <p data-reveal>Agencies, restaurants, shops and tour operators came to us with an operation that stopped scaling. <span class="fade">This is what came out of it.</span></p>
   </section>
 
-  <div class="o-band">
-    <section class="o-sec" id="how">
-      <h2 data-reveal>Start with one company, then add the rest</h2>
-      <ol class="o-steps">
-        <li data-reveal><h3>Diagnosis</h3><p>We look at what each company runs on and where you're losing time or money. It's paid, the price is fixed, and the findings are yours even if we stop there.</p></li>
-        <li data-reveal><h3>Build</h3><p>We connect the first company and you start getting the brief. Once you trust it, we add the others.</p></li>
-        <li data-reveal><h3>Monthly care</h3><p>We keep it running, fix what breaks and adjust the brief when your businesses change.</p></li>
-      </ol>
-    </section>
-  </div>
+  <!-- ── WORK ──────────────────────────────────────────────────────────── -->
+  <section id="work">
 
-  <section class="o-sec o-split" id="privacy">
-    <div data-reveal>
-      <h2>Your numbers stay yours</h2>
-      <p class="o-lead">You'd be showing us things your own managers may not see, so this is settled before we start.</p>
-    </div>
-    <ul class="o-list" data-reveal>
-      <li><b>We sign an NDA</b> before you show us anything.</li>
-      <li><b>We only get the access we need,</b> read-only wherever your software allows it, and you can cut it off at any time.</li>
-      <li><b>Your data is kept apart</b> from every other client's.</li>
-      <li><b>You get a written list</b> of every outside provider that touches your data, including the AI ones.</li>
-    </ul>
-  </section>
-
-  <div class="o-band">
-    <section class="o-sec o-split" id="proof">
-      <div data-reveal>
-        <h2>We run our own business on one</h2>
-        <p class="o-lead">Worker, our founder's marketing agency, looks after 45 client accounts. Every day the system reads the ads, store and email data of each one and warns the team when something is off.</p>
-        <a class="o-link" href="/work">See everything we've built</a>
+    <article class="stage" id="brain" data-stage="01 / 13 — Worker Brain">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">01</span>
+        <div class="stage-headings">
+          <span class="stage-client">Worker · marketing agency</span>
+          <h3 class="stage-title">Worker Brain</h3>
+        </div>
       </div>
-      <div class="o-shot" data-reveal><img src="/assets/img/cases/brain.webp?v=1" alt="The agency's panel, with client names and figures replaced" width="1120" height="630" loading="lazy" decoding="async"></div>
-    </section>
-  </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Worker Brain — panel</span><span></span></div>
+          <img src="/assets/img/cases/brain.webp?v=1" alt="The Worker Brain panel with the unified channel overview" width="1120" height="630" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>45</b><span>accounts on a single surface</span></div>
+        <p class="stage-lede">Eight native integrations into one daily snapshot, per-channel alerts, Slack digests and an AI analyst over each client's data.</p>
+        <ul class="stack"><li>Next.js</li><li>Firestore</li><li>Claude</li><li>Gemini</li><li>Slack</li></ul>
+      </div>
+    </article>
 
-  <section class="o-sec" id="who">
-    <div class="o-who" data-reveal>
-      <img src="/assets/img/gabi.jpg" alt="Gabi Uccello" width="420" height="450" loading="lazy" decoding="async">
-      <div>
-        <h2>You deal with Gabi</h2>
-        <p>Gabi Uccello founded Beast Machine after 17 years in digital marketing and five as a software developer. Gabi takes your call and answers your messages. Beast Machine is a US LLC, and Gabi works from Buenos Aires, one or two hours ahead of New York.</p>
+    <article class="stage" id="hacetupedido" data-stage="02 / 13 — Hacé tu pedido">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">02</span>
+        <div class="stage-headings">
+          <span class="stage-client">Worker · WhatsApp ordering</span>
+          <h3 class="stage-title">Hacé tu pedido</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Hacé tu pedido</span><span></span></div>
+          <img src="/assets/img/cases/hacetupedido.webp?v=1" alt="The Hacé tu pedido landing page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>1 row</b><span>to onboard a new business</span></div>
+        <p class="stage-lede">A multi-tenant engine serving every business's catalogue and delivering the order already written out on WhatsApp, with a ticket printed at the counter.</p>
+        <ul class="stack"><li>Next.js</li><li>Supabase</li><li>Multi-tenant</li><li>WhatsApp</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="sagrado" data-stage="03 / 13 — From QR menu to printed ticket">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">03</span>
+        <div class="stage-headings">
+          <span class="stage-client">Sagrado Sushi · restaurant</span>
+          <h3 class="stage-title">From QR menu to printed ticket</h3>
+        </div>
+      </div>
+      <div class="phone-row">
+        <div class="phone-stage">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone" data-phone>
+            <div class="phone-screen">
+              <img data-phonescroll src="/assets/img/cases/sagrado.webp?v=2" alt="The Sagrado Sushi menu on a phone" width="798" height="1792" loading="lazy" decoding="async">
+              <div class="phone-notch" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-copy">
+          <span class="label">The problem</span>
+          <p class="problem">Orders arrived typed by the diner: a missing address, an item that no longer existed, a total that did not add up.</p>
+          <span class="note">Real screenshot · auto-scroll</span>
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>0</b><span>orders typed out by hand</span></div>
+        <p class="stage-lede">The menu builds the order and opens the venue's chat with the message already written. A Chrome extension prints the ticket.</p>
+        <ul class="stack"><li>Next.js</li><li>Firestore</li><li>Chrome extension</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="lati" data-stage="04 / 13 — latitravel.com">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">04</span>
+        <div class="stage-headings">
+          <span class="stage-client">Lati Travel · tour operator</span>
+          <h3 class="stage-title">latitravel.com</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">latitravel.com</span><span></span></div>
+          <img src="/assets/img/cases/lati.webp?v=1" alt="Lati Travel home page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>251</b><span>static, indexable pages</span></div>
+        <p class="stage-lede">WordPress rebuilt in Astro: 158 experiences, 24 destinations, 42 guides and 314 tests that fail the build if an unbacked promise returns.</p>
+        <ul class="stack"><li>Astro</li><li>SEO &amp; GEO</li><li>GitHub Actions</li><li>Vercel</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="worker" data-stage="05 / 13 — Worker's new site">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">05</span>
+        <div class="stage-headings">
+          <span class="stage-client">Worker · agency website</span>
+          <h3 class="stage-title">Worker's new site</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Worker — institutional site</span><span></span></div>
+          <img src="/assets/img/cases/worker.webp?v=1" alt="The new Worker home page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>2</b><span>businesses in one site: ecommerce and B2B</span></div>
+        <p class="stage-lede">How the agency works today, specialists plus AI, with a hero that rotates real, anonymized alerts from the Brain.</p>
+        <ul class="stack"><li>Institutional site</li><li>SEO</li><li>Vercel</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="quinton" data-stage="06 / 13 — A store for a considered purchase">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">06</span>
+        <div class="stage-headings">
+          <span class="stage-client">Quinton · electric mobility</span>
+          <h3 class="stage-title">A store for a considered purchase</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Quinton — store</span><span></span></div>
+          <img src="/assets/img/cases/quinton.webp?v=1" alt="The Quinton store home page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>19</b><span>models, financing and shipping up front</span></div>
+        <p class="stage-lede">A custom Shopify store: scooters and e-bikes browsable by type, financing and warranty before checkout, and WhatsApp on every page.</p>
+        <ul class="stack"><li>Shopify</li><li>Mercado Pago</li><li>WhatsApp</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="presencia" data-stage="07 / 13 — Digital menu and floor panel">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">07</span>
+        <div class="stage-headings">
+          <span class="stage-client">Presencia · restaurant</span>
+          <h3 class="stage-title">Digital menu and floor panel</h3>
+        </div>
+      </div>
+      <div class="phone-row">
+        <div class="phone-stage">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone" data-phone>
+            <div class="phone-screen">
+              <img data-phonescroll src="/assets/img/cases/presencia.webp?v=2" alt="The Presencia menu on a phone" width="798" height="1792" loading="lazy" decoding="async">
+              <div class="phone-notch" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-copy">
+          <span class="label">The problem</span>
+          <p class="problem">Five paper menus, with prices that move and dishes that run out mid-service.</p>
+          <span class="note">Real screenshot · auto-scroll</span>
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>5 → 1</b><span>paper menus, one live menu</span></div>
+        <p class="stage-lede">Marking a dish sold out reaches phones already open, with no reload. Around it, an invitation-only members club with an Apple Wallet pass.</p>
+        <ul class="stack"><li>Next.js</li><li>Firestore</li><li>Apple Wallet</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="aires" data-stage="08 / 13 — Quotes and landing page">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">08</span>
+        <div class="stage-headings">
+          <span class="stage-client">Aires Publicidad · signage</span>
+          <h3 class="stage-title">Quotes and landing page</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Aires Publicidad</span><span></span></div>
+          <img src="/assets/img/cases/aires.webp?v=2" alt="Aires Publicidad home page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>56 h</b><span>a month given back to the sales rep</span></div>
+        <p class="stage-lede">Branded 52 KB PDFs in vector text, and a Worker that injects SEO and tracking so a redesign never wipes it out.</p>
+        <ul class="stack"><li>jsPDF</li><li>Cloudflare Workers</li><li>Meta CAPI</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="partymarket" data-stage="09 / 13 — Halloween on WhatsApp">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">09</span>
+        <div class="stage-headings">
+          <span class="stage-client">Party Market · party shop</span>
+          <h3 class="stage-title">Halloween on WhatsApp</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Party Market — catalogue</span><span></span></div>
+          <img src="/assets/img/cases/partymarket.webp?v=2" alt="The Party Market catalogue" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>250</b><span>products priced off a wholesaler</span></div>
+        <p class="stage-lede">A photo catalogue with a size picker and search. Repricing the whole catalogue is changing one number.</p>
+        <ul class="stack"><li>Next.js</li><li>Supabase</li><li>Supplier sync</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="casas" data-stage="10 / 13 — Four houses, a panel on the phone">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">10</span>
+        <div class="stage-headings">
+          <span class="stage-client">Casas en Valeria del Mar · holiday rental</span>
+          <h3 class="stage-title">Four houses, a panel on the phone</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Casas en Valeria del Mar</span><span></span></div>
+          <img src="/assets/img/cases/casas-valeria.webp?v=1" alt="The Casas en Valeria del Mar home page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>20</b><span>versions to roll back to</span></div>
+        <p class="stage-lede">No database: one JSON on Vercel Blob with four houses, sixteen periods and per-night availability that never collides.</p>
+        <ul class="stack"><li>Next.js</li><li>Tailwind</li><li>Vercel Blob</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="gymcounter" data-stage="11 / 13 — Training with no connection">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">11</span>
+        <div class="stage-headings">
+          <span class="stage-client">GymCounter · training app</span>
+          <h3 class="stage-title">Training with no connection</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">GymCounter</span><span></span></div>
+          <img src="/assets/img/cases/gymcounter.webp?v=2" alt="The GymCounter home page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>180</b><span>days of program, offline</span></div>
+        <p class="stage-lede">A PWA with a protocol engine, logging in IndexedDB that syncs later, and subscriptions on Stripe.</p>
+        <ul class="stack"><li>Next.js</li><li>React 19</li><li>Firebase</li><li>Stripe</li><li>PWA</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="museo" data-stage="12 / 13 — Public site and operations platform">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">12</span>
+        <div class="stage-headings">
+          <span class="stage-client">El Museo Viajero · touring theatre</span>
+          <h3 class="stage-title">Public site and operations platform</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">El Museo Viajero</span><span></span></div>
+          <img src="/assets/img/cases/museo.webp?v=1" alt="The El Museo Viajero home page" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>0</b><span>spreadsheets to run a season</span></div>
+        <p class="stage-lede">A public programme, material by subscription, and behind it: calendar, bookings, attendance and settlements.</p>
+        <ul class="stack"><li>Next.js</li><li>React</li><li>Firestore</li></ul>
+      </div>
+    </article>
+
+    <article class="stage" id="alko" data-stage="13 / 13 — A catalogue the client edits itself">
+      <div class="stage-head" data-reveal>
+        <span class="stage-num">13</span>
+        <div class="stage-headings">
+          <span class="stage-client">Alko · electrical materials</span>
+          <h3 class="stage-title">A catalogue the client edits itself</h3>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-glow" aria-hidden="true"></div>
+        <div class="browser" data-scale>
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">Alko — brands</span><span></span></div>
+          <img src="/assets/img/cases/alko.webp?v=1" alt="The brands Alko distributes" width="960" height="600" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="stage-foot" data-reveal>
+        <div class="stage-metric"><b>45</b><span>brands and 26 lines from a spreadsheet</span></div>
+        <p class="stage-lede">A distributor since 1977 with no site of its own: four pages generated by scripts and 36 text values the client changes without republishing.</p>
+        <ul class="stack"><li>Go High Level</li><li>Node</li><li>Custom Values</li></ul>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ── LAB ───────────────────────────────────────────────────────────── -->
+  <section class="lab" id="lab">
+    <div class="lab-head" data-reveal>
+      <h2 class="lab-title">Lab<span>.</span></h2>
+      <p>Internal tools, AI and the infrastructure you don't see in a screenshot.</p>
+    </div>
+    <div class="lab-grid">
+      <div class="lab-cell" data-reveal>
+        <span class="lab-client">Presencia · club</span>
+        <span class="lab-metric">0</span>
+        <span class="lab-metric-label">logins: the link is the credential</span>
+        <h3>An invitation-only club</h3>
+        <p>Nominations, editions, a door list with check-in and a signed Apple Wallet pass.</p>
+      </div>
+      <div class="lab-cell" data-reveal>
+        <span class="lab-client">Worker · operation</span>
+        <span class="lab-metric">89</span>
+        <span class="lab-metric-label">documents + per-client memory</span>
+        <h3>An AI workbench</h3>
+        <p>The AI starts with one client's context. Nothing leaks into the next.</p>
+      </div>
+      <div class="lab-cell" data-reveal>
+        <span class="lab-client">Worker · engineering</span>
+        <span class="lab-metric">1</span>
+        <span class="lab-metric-label">framework, every repo</span>
+        <h3>Gates for AI-written code</h3>
+        <p>Secrets, a blocking pre-push gate, static analysis. Quality can only go up.</p>
+      </div>
+      <div class="lab-cell" data-reveal>
+        <span class="lab-client">Worker · ecommerce</span>
+        <span class="lab-metric">100%</span>
+        <span class="lab-metric-label">of changes reversible</span>
+        <h3>Shopify and TiendaNube in plain language</h3>
+        <p>The owner edits their store by asking, with preview, confirmation and undo.</p>
+      </div>
+      <div class="lab-cell" data-reveal>
+        <span class="lab-client">Worker · creative</span>
+        <span class="lab-metric">1 → N</span>
+        <span class="lab-metric-label">one brief, many variations</span>
+        <h3>Ad creative at campaign speed</h3>
+        <p>Blueprints, data from the product URL, variations from one photo and vertical video.</p>
+      </div>
+      <div class="lab-cell" data-reveal>
+        <span class="lab-client">Alynk · portfolio</span>
+        <span class="lab-metric">0</span>
+        <span class="lab-metric-label">parse errors on screen</span>
+        <h3>Portfolio statements on the phone</h3>
+        <p>The spreadsheet stays the source of truth; reconciliation checks stop the pipeline.</p>
       </div>
     </div>
   </section>
 
-  <section class="o-sec o-split o-faq" id="faq" style="padding-top:0">
-    <h2 data-reveal>Questions owners ask</h2>
-    <div data-reveal>
-      <details><summary>What does it cost?</summary><p>The diagnosis has a fixed price, and you get it in writing before we start. The build and the monthly fee depend on how many companies you have and what they run on, so we quote them once the diagnosis is done.</p></details>
-      <details><summary>Do my companies have to change the software they use?</summary><p>No. We read from what they already have. If one of your tools can't be connected, we tell you during the diagnosis, before you pay for a build.</p></details>
-      <details><summary>Is this AI?</summary><p>Yes, AI does the reading and writes the brief. The figures come straight from your systems, and it doesn't send, pay or change anything unless you approve it.</p></details>
-      <details><summary>I only have one company. Does it make sense?</summary><p>It can, if that company has several locations or your numbers live in different places. Tell us on the call and we'll say so if it doesn't.</p></details>
-      <details><summary>Can you help with my homes and family paperwork too?</summary><p>Yes. Gabi handles that privately, outside your companies. You can read about it at <a class="o-link" style="margin:0;font-size:inherit" href="https://www.gabiuccello.com/en/">gabiuccello.com/en</a>.</p></details>
+  <!-- ── MARQUEES ──────────────────────────────────────────────────────── -->
+  <section class="marquees" aria-hidden="true">
+    <div class="marquee-row" data-marquee="0.05">
+      <span>Next.js<i>✦</i></span><span>Supabase<i>✦</i></span><span>Firestore<i>✦</i></span><span>Astro<i>✦</i></span><span>Stripe<i>✦</i></span><span>Claude<i>✦</i></span><span>Gemini<i>✦</i></span><span>Veo<i>✦</i></span><span>Cloudflare<i>✦</i></span><span>Next.js<i>✦</i></span><span>Supabase<i>✦</i></span><span>Firestore<i>✦</i></span><span>Astro<i>✦</i></span><span>Stripe<i>✦</i></span><span>Claude<i>✦</i></span><span>Gemini<i>✦</i></span><span>Veo<i>✦</i></span><span>Cloudflare<i>✦</i></span>
+    </div>
+    <div class="marquee-row outline" data-marquee="-0.04">
+      <span>WhatsApp<i>✦</i></span><span>Shopify<i>✦</i></span><span>TiendaNube<i>✦</i></span><span>MCP<i>✦</i></span><span>Slack<i>✦</i></span><span>Meta CAPI<i>✦</i></span><span>PWA<i>✦</i></span><span>Playwright<i>✦</i></span><span>Vercel<i>✦</i></span><span>WhatsApp<i>✦</i></span><span>Shopify<i>✦</i></span><span>TiendaNube<i>✦</i></span><span>MCP<i>✦</i></span><span>Slack<i>✦</i></span><span>Meta CAPI<i>✦</i></span><span>PWA<i>✦</i></span><span>Playwright<i>✦</i></span><span>Vercel<i>✦</i></span>
     </div>
   </section>
 
-  <div class="o-band">
-    <section class="o-sec o-end" id="contact">
-      <h2 data-reveal>What would you do with the extra time?</h2>
-      <p class="o-lead" data-reveal>Tell us on a call which company takes the most out of your week. We'll say what we would connect first, and if we're not the right people for it, we'll tell you.</p>
-      <div class="o-cta" data-reveal>
-        <a class="o-btn" href="https://calendar.app.google/Eo3YfiNsUt7Au1s8A" target="_blank" rel="noopener">Book a private call</a>
-        <small>Or write on <a class="o-link" style="margin:0;font-size:inherit" href="https://wa.me/5491132556383" target="_blank" rel="noopener">WhatsApp</a></small>
-      </div>
-    </section>
-  </div>
+  <!-- ── CONTACT ───────────────────────────────────────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="contact-mark" data-reveal aria-hidden="true">
+      <img src="/assets/img/logo-front-mark.png?v=1" alt="" width="559" height="625">
+      <img data-l="eyes2" src="/assets/img/logo-front-eyes.png?v=6" alt="" width="559" height="625">
+    </div>
+    <a class="contact-cta" data-reveal href="https://wa.me/5491132556383" target="_blank" rel="noopener">What do we build next?</a>
+    <a class="contact-pill" href="https://wa.me/5491132556383" target="_blank" rel="noopener">WhatsApp · +54 9 11 3255-6383 ↗</a>
+  </section>
 
 </main>
 
+<!-- ── FOOTER ──────────────────────────────────────────────────────────── -->
 <footer class="footer">
   <div class="wrap">
-    <span>© <span data-year>2026</span> Beast Machine LLC</span>
-    <span><a href="/work">Work</a> · <a href="/es" hreflang="es">Español</a></span>
+    <span>© <span data-year>2026</span> Beast Machine</span>
+    <span>Buenos Aires, Argentina</span>
   </div>
 </footer>
 
+<div class="hud" data-hud aria-hidden="true"></div>
+
 <script src="/assets/js/app.js?v=9" defer></script>
+<script src="/assets/js/beast-logo.js?v=1" defer></script>
 </body>
 </html>

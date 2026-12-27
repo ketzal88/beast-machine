@@ -8,7 +8,7 @@ Sitio estático (HTML + CSS + JS vanilla, sin build step) desplegado en Vercel s
 ```
 es/index.html           Home en español  (/es), portfolio
 index.html              Home: landing para dueños con varias empresas, solo en inglés (antes /owners, que redirige)
-work.html               Los 13 proyectos en inglés (/work), con la UI clara de la home (owners.css, sección /work). /es sigue con el diseño oscuro
+work.html               Los 12 proyectos en inglés (/work), con la UI clara de la home (owners.css, sección /work). /es sigue con el diseño oscuro
 assets/css/style.css    Sistema de diseño y layout
 assets/css/owners.css   Solo index.html (clases o-*), se carga después de style.css
 assets/js/app.js        Interacciones: logo, reveals, mockups al scroll, marquees, HUD
@@ -53,11 +53,11 @@ La página es una sola columna vertical:
 
 ## La sección de Trabajo y el Lab
 
-Diecinueve trabajos en total: **trece casos** con captura en `#work`/`#trabajo` y **seis
-piezas** sin pantalla propia en el `#lab`. El hero y la meta dicen "19 trabajos"; el HUD
-flotante numera sólo los trece casos (`NN / 13`).
+Dieciocho trabajos en total: **doce casos** con captura en `#work`/`#trabajo` y **seis
+piezas** sin pantalla propia en el `#lab`. El hero y la meta dicen "18 trabajos"; el HUD
+flotante numera sólo los doce casos (`NN / 12`).
 
-Cada caso es un `<article class="stage">` con `id` y `data-stage="NN / 13 — Título"` (lo
+Cada caso es un `<article class="stage">` con `id` y `data-stage="NN / 12 — Título"` (lo
 que muestra el HUD). Dos formas:
 
 - **Web** (`.mock` → `.browser[data-scale]`): la captura dentro de un marco de navegador
@@ -92,13 +92,13 @@ cliente (`.stage-client`), no a quien escribió el código. Worker aparece como 
 2. Si es caso: decidir web (marco de navegador) o celular (teléfono con scroll), subir la
    captura a `assets/img/cases/<slug>.webp` y poner la métrica + bajada + stack.
 3. Renumerar los `data-stage` y los `.stage-num` si se inserta en el medio, y ajustar el
-   total del HUD y el "19 trabajos" del hero/meta si cambia la cuenta.
+   total del HUD y el "18 trabajos" del hero/meta si cambia la cuenta.
 4. Sumar el stack nuevo a los marquees sólo si aporta (son nombres de tecnología, no de
    cliente).
 
 ### Las capturas
 
-`assets/img/cases/*.webp`. Hoy hay trece y **todas son capturas reales del producto
+`assets/img/cases/*.webp`. Hoy hay doce y **todas son capturas reales del producto
 corriendo**, tomadas con Playwright (19/9/2026, 10/10/2026 y 24/10/2026), no maquetas:
 
 | Archivo | De dónde salió | Viewport |
@@ -108,7 +108,6 @@ corriendo**, tomadas con Playwright (19/9/2026, 10/10/2026 y 24/10/2026), no maq
 | `partymarket.webp` | www.hace-tu-pedido.site/party-market | 414×896 @2x |
 | `aires.webp` | airespublicidad.com.ar | 1440×900, recortada |
 | `lati.webp` | www.latitravel.com | 1440×900 |
-| `museo.webp` | www.elmuseoviajero.com.ar | 1440×900 |
 | `presencia.webp` | presencia-carta.vercel.app/carta | 414×896 |
 | `sagrado.webp` | sagrado-sushi-carta.vercel.app | 414×896 |
 | `gymcounter.webp` | `localhost:3001` (gymcounter, `npm run dev`) | 1440×900 |

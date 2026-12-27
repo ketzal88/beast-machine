@@ -242,7 +242,7 @@
 @media(max-width:1080px){
   .o-low .o-scene,.o-low .o-say{height:760px}
   .o-all13 .w2{grid-column:span 3}
-  .o-all13 .w2:is(#casas,#alko){grid-column:1/-1}
+  .o-all13 #alko{grid-column:1/-1}
   .o-stick{position:static}
   .o-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-top:12px;padding-bottom:34px;margin-top:-82px}
   .o-strip::-webkit-scrollbar{display:none}
@@ -250,7 +250,7 @@
 }
 @media(max-width:860px){
   .o-all13,.o-all13 .o-rev{grid-template-columns:minmax(0,1fr)}
-  .o-all13 .o-case,.o-all13 .w2:is(#casas,#alko){grid-column:1/-1}
+  .o-all13 .o-case,.o-all13 #alko{grid-column:1/-1}
   .o-all13 .o-rev .o-txt{order:0}
   .o-all13 .o-rev img{border-radius:16px 0 0 0}
 }

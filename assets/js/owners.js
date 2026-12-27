@@ -22,7 +22,7 @@
     if(!auto)return;
     cos.forEach(function(c,i){
       var b=c.querySelector('button');if(!b)return;
-      later(function(){b.classList.add('tap')},2600+i*900);
+      later(function(){b.classList.add('tap');if(window.oLook)oLook(c)},2600+i*900);
       later(function(){b.classList.remove('tap');done(i)},2900+i*900);
     });
   }
